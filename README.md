@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Sopra Steria** | Spécialiste DevOps junior (AWS / Terraform) – secteur aéronautique | Montréal, QC | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000166950466?utm_source=zapply) |
+| **Sopra Steria** | Spécialiste DevOps junior (AWS / Terraform) – secteur aéronautique | Montréal, QC | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000166950466?utm_source=zapply) |
 | **Autodesk** | Intern, Software Developer, Stagiaire en Développement Logiciel | AMER - Canada - Quebec - Montreal | 14h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://autodesk.eightfold.ai/careers/job/1443154567435?utm_source=zapply) |
 | **Autodesk** | Stagiaire en Développement Cloud/ Intern, Cloud Developer | AMER - Canada - Quebec - Montreal | 14h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://autodesk.eightfold.ai/careers/job/1443154510155?utm_source=zapply) |
 | **Autodesk** | Intern, DevOps - Stagiaire, DevOps | AMER - Canada - Quebec - Montreal | 14h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://autodesk.eightfold.ai/careers/job/1443154637901?utm_source=zapply) |
