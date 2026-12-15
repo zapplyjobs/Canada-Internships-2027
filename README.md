@@ -16,7 +16,7 @@
 <p align="center">🚀 Internships and co-ops across tech, business, healthcare, and more for students in Canada, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Total%20Internships-188-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
+  <img src="https://img.shields.io/badge/Total%20Internships-187-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
   <img src="https://img.shields.io/badge/Software%20Engineering-56-2F81F7?style=flat&logo=briefcase" height="30" alt="Software Engineering">
   <img src="https://img.shields.io/badge/Companies-67-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -65,9 +65,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Capital One** | Intern, Full Stack Software Engineer - Team Tachyon One - Summer 2027 | Toronto, ON | 51m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273?utm_source=zapply) |
-| **Capital One** | Intern, Backend Software Engineer - Team BackToTheCRedit - Summer 2027 | Toronto, ON | 51m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271?utm_source=zapply) |
-| **Capital One** | Intern, Full Stack Software Engineer - Team Pickle - Summer 2027 | Toronto, ON | 51m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269?utm_source=zapply) |
+| **Capital One** | Intern, Full Stack Software Engineer - Team Tachyon One - Summer 2027 | Toronto, ON | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273?utm_source=zapply) |
+| **Capital One** | Intern, Backend Software Engineer - Team BackToTheCRedit - Summer 2027 | Toronto, ON | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271?utm_source=zapply) |
+| **Capital One** | Intern, Full Stack Software Engineer - Team Pickle - Summer 2027 | Toronto, ON | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269?utm_source=zapply) |
 | **Amplitude** | Software Engineer I, Session Replay - Product Engineering | Vancouver, BC | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc?utm_source=zapply) |
 | **Amplitude** | Software Engineer I, Session Replay - Infrastructure | Vancouver, BC | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f?utm_source=zapply) |
 | **Sopra Steria** | Spécialiste DevOps junior (AWS / Terraform) – secteur aéronautique | Montréal, QC | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000166950466?utm_source=zapply) |
@@ -76,8 +76,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Autodesk** | Stagiaire en Développement Cloud/ Intern, Cloud Developer | AMER - Canada - Quebec - Montreal | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://autodesk.eightfold.ai/careers/job/1443154510155?utm_source=zapply) |
 | **Asana** | Software Engineer Intern | Vancouver, BC | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370&utm_source=zapply) |
 | **Motorola Solutions** | Software Engineer Co-op | Gatineau | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Gatineau-Canada/Software-Engineer-Co-op_R71169?utm_source=zapply) |
-| **Cisco** | Software Developer Embedded Systems I (Co-op) - Canada | Kanata Ontario Canada +5 more | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Kanata-Ontario-Canada/Software-Developer-Embedded-Systems-I--Co-op----Canada_2024111?utm_source=zapply) |
 | **TD Bank** | Information Security Specialist (Application Security Advisory Services) | Toronto | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Information-Security-Specialist--Application-Security-Advisory-Services-_R_1526472-1?utm_source=zapply) |
+| **Cisco** | Software Developer Embedded Systems I (Co-op) - Canada | Kanata Ontario Canada +5 more | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Kanata-Ontario-Canada/Software-Developer-Embedded-Systems-I--Co-op----Canada_2024111?utm_source=zapply) |
 | **Generac** | Software Engineer co-op | Toronto | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://generac.wd5.myworkdayjobs.com/External/job/Toronto-Canada/Software-Engineer-co-op_JR19063?utm_source=zapply) |
 | **TD Bank** | Software Engineer I - Mainframe | Toronto | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Software-Engineer-I---Mainframe_R_1525525?utm_source=zapply) |
 | **Cisco** | Software Developer Embedded Systems I (Co-op) - Canada | Kanata | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.cisco.com/global/en/job/CISCISGLOBAL2024111EXTERNALENGLOBAL/Software-Developer-Embedded-Systems-I-Co-op-Canada?utm_source=zapply) |
@@ -290,7 +290,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 188 current opportunities from 67 companies**
+**🎯 187 current opportunities from 67 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
