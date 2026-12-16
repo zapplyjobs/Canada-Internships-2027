@@ -16,9 +16,9 @@
 <p align="center">🚀 Internships and co-ops across tech, business, healthcare, and more for students in Canada, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Total%20Internships-175-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
-  <img src="https://img.shields.io/badge/Software%20Engineering-58-2F81F7?style=flat&logo=briefcase" height="30" alt="Software Engineering">
-  <img src="https://img.shields.io/badge/Companies-65-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Total%20Internships-173-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
+  <img src="https://img.shields.io/badge/Software%20Engineering-57-2F81F7?style=flat&logo=briefcase" height="30" alt="Software Engineering">
+  <img src="https://img.shields.io/badge/Companies-63-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Roblox** | \[2027\] Software Engineer, Rendering - Early Career | Vancouver, BC | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.roblox.com/jobs/8435829?gh_jid=8435829&utm_source=zapply) |
+| **Roblox** | \[2027\] Software Engineer, Rendering - Early Career | Vancouver, BC | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.roblox.com/jobs/8435829?gh_jid=8435829&utm_source=zapply) |
 | **Amplitude** | Software Engineer I, Session Replay - Product Engineering | Vancouver, BC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc?utm_source=zapply) |
 | **Amplitude** | Software Engineer I, Session Replay - Infrastructure | Vancouver, BC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f?utm_source=zapply) |
 | **Capital One** | Intern, Full Stack Software Engineer - Team Tachyon One - Summer 2027 | Toronto, ON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273?utm_source=zapply) |
@@ -105,7 +105,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Nokia** | Embedded C/C++ SW Developer Co-op/Intern | Canada | 2026-10-15 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41311?utm_source=zapply) |
 | **Pinterest** | Software Engineering Intern 2027 (Toronto) | Toronto, ON | 2026-10-01 |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.pinterestcareers.com/jobs/?gh_jid=8138039&utm_source=zapply) |
 | **Lyft** | Business Systems Engineer Intern, Finance Technology (Summer 2027) | Toronto | 2026-09-28 |  | [<img src="images/apply.png" width="100" alt="Apply">](https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002&utm_source=zapply) |
-| **Magnet Forensics** | Software Developer Co-op (Winter 2027) | Waterloo, ON | 2026-09-18 |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52?utm_source=zapply) |
 | **Stripe** | Software Engineer, Early Career — Immediate Start | Toronto | 2026-09-17 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://stripe.com/jobs/search?gh_jid=8212517&utm_source=zapply) |
 | **Tower Research Capital** | Stagiaire en développement de logiciels (été 2027) / Software Developer Intern (Summer 2027) | Montreal | 2026-09-17 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tower-research.com/open-positions/?gh_jid=8212179&utm_source=zapply) |
 | **Qualcomm** | FY27 Intern - Firmware/Embedded Software Engineering Internship - Canada (12 or 16 months) | Toronto | 2026-09-17 |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.qualcomm.com/careers/job/446721141411?utm_source=zapply) |
@@ -288,7 +287,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 175 current opportunities from 65 companies**
+**🎯 173 current opportunities from 63 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
