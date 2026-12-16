@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Motorola Solutions** | Systems Engineering Intern - 2027 Internship (Hybrid) / Stagiaire en ingénierie des systèmes -... | Gatineau | 30m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Gatineau-Canada/Systems-Engineering-Intern---2027-Internship--Hybrid----Stagiaire-en-ingnierie-des-systmes---Stage-pratique-2027--Hybride-_R70706?utm_source=zapply) |
+| **Motorola Solutions** | Systems Engineering Intern - 2027 Internship (Hybrid) / Stagiaire en ingénierie des systèmes -... | Gatineau | 35m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Gatineau-Canada/Systems-Engineering-Intern---2027-Internship--Hybrid----Stagiaire-en-ingnierie-des-systmes---Stage-pratique-2027--Hybride-_R70706?utm_source=zapply) |
 | **Roblox** | \[2027\] Software Engineer, Rendering - Early Career | Vancouver, BC | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.roblox.com/jobs/8435829?gh_jid=8435829&utm_source=zapply) |
 | **Amplitude** | Software Engineer I, Session Replay - Product Engineering | Vancouver, BC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc?utm_source=zapply) |
 | **Amplitude** | Software Engineer I, Session Replay - Infrastructure | Vancouver, BC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f?utm_source=zapply) |
@@ -126,7 +126,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Intel** | High Speed SerDes Post-Silicon Validation PEY | Canada | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/High-Speed-SerDes-Post-Silicon-Validation-PEY_JR0290125?utm_source=zapply) |
+| **Intel** | High Speed SerDes Post-Silicon Validation PEY | Canada | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/High-Speed-SerDes-Post-Silicon-Validation-PEY_JR0290125?utm_source=zapply) |
 | **Motorola Solutions** | Electrical Designer | Vancouver | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Vancouver-Canada/Electrical-Designer_R71491?utm_source=zapply) |
 | **Stryker** | Software Test Engineer, Co-op | Burnaby | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Burnaby-Canada/Software-Test-Engineer--Co-op_R576931?utm_source=zapply) |
 | **Stantec** | Electrical Engineering Student - Buildings (Summer 2027) - 12-16 Month Term | Calgary, AB | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007930?utm_source=zapply) |
