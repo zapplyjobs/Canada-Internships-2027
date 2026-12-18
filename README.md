@@ -125,7 +125,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Marvell** | Silicon Photonics & Validation Intern | Ottawa | 40m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Silicon-Photonics---Validation-Intern_2604620?utm_source=zapply) |
+| **Marvell** | Silicon Photonics & Validation Intern | Ottawa | 14m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Silicon-Photonics---Validation-Intern_2604620?utm_source=zapply) |
 | **Stantec** | Electrical Engineering Intern - Winter 2027 | Markham, ON | 18h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009431?utm_source=zapply) |
 | **Intel** | High Speed SerDes Post-Silicon Validation PEY | Canada | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/High-Speed-SerDes-Post-Silicon-Validation-PEY_JR0290125?utm_source=zapply) |
 | **Motorola Solutions** | Electrical Designer | Vancouver | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Vancouver-Canada/Electrical-Designer_R71491?utm_source=zapply) |
