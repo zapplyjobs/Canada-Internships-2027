@@ -16,7 +16,7 @@
 <p align="center">🚀 Internships and co-ops across tech, business, healthcare, and more for students in Canada, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Total%20Internships-163-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
+  <img src="https://img.shields.io/badge/Total%20Internships-164-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
   <img src="https://img.shields.io/badge/Software%20Engineering-51-2F81F7?style=flat&logo=briefcase" height="30" alt="Software Engineering">
   <img src="https://img.shields.io/badge/Companies-64-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Agility PR Solutions** | Junior Software Developer (Content Integration & Data Pipelines) | Ottawa | First seen 29m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/agilitypr/jobs/c8659284-b825-4008-8ddb-8b98d6368989?utm_source=zapply) |
-| **Google** | Software Developer Intern, PhD, Summer 2027 | Canada | First seen 29m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/112518690523488966?utm_source=zapply) |
+| **Agility PR Solutions** | Junior Software Developer (Content Integration & Data Pipelines) | Ottawa | First seen 39m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/agilitypr/jobs/c8659284-b825-4008-8ddb-8b98d6368989?utm_source=zapply) |
+| **Google** | Software Developer Intern, PhD, Summer 2027 | Canada | First seen 39m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/112518690523488966?utm_source=zapply) |
 | **Capital One** | Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027 | Toronto, ON | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201?utm_source=zapply) |
 | **Capital One** | Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027 | Toronto, ON | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266?utm_source=zapply) |
 | **Eaton** | Intern, Software Engineering (12-month) - Burlington, ON | Burlington | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eaton.eightfold.ai/careers/job/687240420337?utm_source=zapply) |
@@ -272,7 +272,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 163 current opportunities from 64 companies**
+**🎯 164 current opportunities from 64 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
