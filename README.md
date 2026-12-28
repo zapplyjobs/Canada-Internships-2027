@@ -16,8 +16,8 @@
 <p align="center">🚀 Internships and co-ops across tech, business, healthcare, and more for students in Canada, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Total%20Internships-164-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
-  <img src="https://img.shields.io/badge/Software%20Engineering-54-2F81F7?style=flat&logo=briefcase" height="30" alt="Software Engineering">
+  <img src="https://img.shields.io/badge/Total%20Internships-163-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
+  <img src="https://img.shields.io/badge/Software%20Engineering-53-2F81F7?style=flat&logo=briefcase" height="30" alt="Software Engineering">
   <img src="https://img.shields.io/badge/Companies-63-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -65,9 +65,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **BMO** | Junior Software Developer, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562-1?utm_source=zapply) |
-| **BMO** | Junior Software Developer, Summer 2027 (Co-op/Internship) - 8 Months | Toronto, ON | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565-1?utm_source=zapply) |
-| **BMO** | Software Developer, Summer 2027 (Co-op/Internship) - 12 Months | Toronto, ON | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602-1?utm_source=zapply) |
+| **BMO** | Junior Software Developer, Summer 2027 (Co-op/Internship) - 8 Months | Toronto, ON | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565-1?utm_source=zapply) |
+| **BMO** | Junior Software Developer, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562-1?utm_source=zapply) |
+| **BMO** | Software Developer, Summer 2027 (Co-op/Internship) - 12 Months | Toronto, ON | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602-1?utm_source=zapply) |
 | **Agility PR Solutions** | Junior Software Developer (Content Integration & Data Pipelines) | Ottawa | First seen 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/agilitypr/jobs/c8659284-b825-4008-8ddb-8b98d6368989?utm_source=zapply) |
 | **Google** | Software Developer Intern, PhD, Summer 2027 | Canada | First seen 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/112518690523488966?utm_source=zapply) |
 | **Capital One** | Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027 | Toronto, ON | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201?utm_source=zapply) |
@@ -150,8 +150,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
 | **Semtech** | Salesforce QA & Data Analyst Co-Op | CAN - Burlington, ON | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/SemtechCareers/job/CAN---Burlington-ON/Salesforce-QA---Data-Analyst-Co-Op_REQ3767?utm_source=zapply) |
-| **BMO** | Data Analyst Intern, Summer 2027 (Co-op/Internship) - 4 months | Toronto, ON | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707-1?utm_source=zapply) |
-| **BMO** | Data Scientist Intern, Summer 2027 (Co-op/Internship) - 4 months | Toronto, ON | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703-1?utm_source=zapply) |
+| **BMO** | Data Analyst Intern, Summer 2027 (Co-op/Internship) - 4 months | Toronto, ON | 54m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707-1?utm_source=zapply) |
+| **BMO** | Data Scientist Intern, Summer 2027 (Co-op/Internship) - 4 months | Toronto, ON | 54m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703-1?utm_source=zapply) |
 | **Capital One** | Intern, Data Analytics Engineering - Summer 2027 | Toronto, ON | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Analytics-Engineering---Summer-2027_R1006563-1?utm_source=zapply) |
 | **Capital One** | Intern, Data Scientist - Summer 2027 | Toronto, ON | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Scientist---Summer-2027_R1002165-1?utm_source=zapply) |
 | **TD Bank** | Data Analyst Intern/Co-op | Toronto | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Data-Analyst-Intern-Co-op_R_1526644?utm_source=zapply) |
@@ -274,7 +274,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 164 current opportunities from 63 companies**
+**🎯 163 current opportunities from 63 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
