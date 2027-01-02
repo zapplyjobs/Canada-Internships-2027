@@ -288,6 +288,6 @@ Questions or a different use? Open an issue. We say yes more often than not.
 
 ---
 
-**Last Updated**: January 1, 2027
+**Last Updated**: January 2, 2027
 
 </div>
